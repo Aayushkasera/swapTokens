@@ -1,0 +1,23 @@
+{
+  "name": "interviewtask",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy:local": "hardhat run scripts/deploy.js --network hardhat",
+    "deploy:amoy": "hardhat run scripts/deploy.js --network amoy",
+    "interact:local": "hardhat run scripts/interact.js --network hardhat",
+    "interact:amoy": "hardhat run scripts/interact.js --network amoy",
+    "coverage": "hardhat coverage"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^6.1.2",
+    "dotenv": "^17.4.1",
+    "hardhat": "^2.28.6"
+  }
+}
