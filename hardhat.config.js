@@ -2,6 +2,7 @@ require("@nomicfoundation/hardhat-toolbox");
 require("dotenv").config();
 
 const PRIVATE_KEY = process.env.PRIVATE_KEY;
+const POLYGONSCAN_API_KEY = process.env.POLYGONSCAN_API_KEY;
 
 if (!PRIVATE_KEY) {
   throw new Error("PRIVATE_KEY is not set in .env");
@@ -17,5 +18,18 @@ module.exports = {
       chainId: 80002,
       accounts: [PRIVATE_KEY],
     },
+  },
+  etherscan: {
+    apiKey: POLYGONSCAN_API_KEY,
+    customChains: [
+      {
+        network: "polygonAmoy",
+        chainId: 80002,
+        urls: {
+          apiURL: "https://api-amoy.polygonscan.com/api",
+          browserURL: "https://amoy.polygonscan.com",
+        },
+      },
+    ],
   },
 };
