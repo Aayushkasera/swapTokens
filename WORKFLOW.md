@@ -2,6 +2,10 @@
 
 This document explains how the `TokenSwap` contract works internally — the AMM formula, the lifecycle of a swap, reserve mechanics, and edge case handling.
 
+> **Deployed & Verified on Polygon Amoy**
+> Address: `0x71111FEcADF2C8AfFD0DBAf170D3e4CD5f6F74C7`
+> [View verified source on Polygonscan](https://amoy.polygonscan.com/address/0x71111FEcADF2C8AfFD0DBAf170D3e4CD5f6F74C7#code) | [GitHub](https://github.com/Aayushkasera/swapTokens)
+
 ---
 
 ## Table of Contents

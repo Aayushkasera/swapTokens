@@ -16,6 +16,8 @@ A minimal Automated Market Maker (AMM) smart contract built with Solidity and Ha
 | **Deployer** | `0xbe9d6E79ce610384BbCec8D70C64580192f12B65` |
 | **Initial Reserve A** | 1000 tokens |
 | **Initial Reserve B** | 2000 tokens |
+| **Verified Source** | [View on Polygonscan](https://amoy.polygonscan.com/address/0x71111FEcADF2C8AfFD0DBAf170D3e4CD5f6F74C7#code) |
+| **GitHub Repo** | [Aayushkasera/swapTokens](https://github.com/Aayushkasera/swapTokens) |
 
 ---
 
@@ -78,6 +80,7 @@ npm install
 | `npm run interact:local` | Run full interaction demo on local node |
 | `npm run interact:amoy` | Run full interaction demo on Polygon Amoy |
 | `npm run coverage` | Generate test coverage report |
+| `npx hardhat verify --network amoy <address>` | Verify contract source on Polygonscan |
 
 ---
 
@@ -285,6 +288,25 @@ cast send 0x71111FEcADF2C8AfFD0DBAf170D3e4CD5f6F74C7 \
   100000000000000000000 \
   --rpc-url https://rpc-amoy.polygon.technology \
   --private-key $PRIVATE_KEY
+```
+
+---
+
+## Contract Verification
+
+The contract source is verified on Polygonscan. You can:
+
+- **Read Contract** — call `getReserves`, `getAmountOutAForB`, `getAmountOutBForA` directly in the browser
+- **Write Contract** — execute `swapAForB`, `swapBForA` via MetaMask (connect wallet on Amoy network)
+
+[https://amoy.polygonscan.com/address/0x71111FEcADF2C8AfFD0DBAf170D3e4CD5f6F74C7#code](https://amoy.polygonscan.com/address/0x71111FEcADF2C8AfFD0DBAf170D3e4CD5f6F74C7#code)
+
+### To verify a redeployed contract
+
+Add `POLYGONSCAN_API_KEY` to your `.env`, then run:
+
+```bash
+npx hardhat verify --network amoy <deployed_address>
 ```
 
 ---
